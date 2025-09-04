@@ -5,12 +5,16 @@ public class Ejercicio3 {
         arreglo[1] = 2;
         arreglo[2] = 3;
         arreglo[3] = 4;
-        arreglo[4] = 5;
+        arreglo[4] = 6;
 
+        int[] invertido = new int[arreglo.length];
 
-        for (int i : arreglo) {
+        for (int i = 0; i < arreglo.length ; i++) {
+            invertido[i] = arreglo[arreglo.length - 1 - i];
 
         }
-
+        for (int i : invertido) {
+            System.out.println(i);
+        }
     }
 }
