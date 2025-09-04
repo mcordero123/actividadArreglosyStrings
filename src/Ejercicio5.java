@@ -8,7 +8,7 @@ public class Ejercicio5 {
         String palabra_escrita = palabra.nextLine();
         String invertida = "";
 
-
+//
 
         for (int i = palabra_escrita.length() - 1; i >= 0; i--){
             invertida+= palabra_escrita.charAt(i);

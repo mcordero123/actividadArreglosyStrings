@@ -15,6 +15,7 @@ public class Ejercicio3 {
         }
         for (int i : invertido) {
             System.out.println(i);
+            //
         }
     }
 }

@@ -8,7 +8,7 @@ public class Ejercicio4 {
         arreglo[4] = 6;
         arreglo[5] = 9;
         arreglo[6] = 1;
-
+//
         int max = 21;
 
         for (int i : arreglo) {

@@ -7,6 +7,7 @@ public class Main {
         char[] palabra_escrita = scanner.nextLine().toCharArray();
         System.out.println("Ingrese una letra ");
         char letra_escrita = scanner.nextLine().charAt(0);
+        //
 
         int contador = 0;
         for (char i  : palabra_escrita){

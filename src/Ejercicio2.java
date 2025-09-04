@@ -3,7 +3,7 @@ public class Ejercicio2 {
         String rut = "12345678-9";
 
         int guion = rut.lastIndexOf("-");
-
+//
         System.out.println(rut.substring(guion + 1));
     }
 }
